@@ -1,6 +1,6 @@
-from typing import Optional, Union, Generator, Mapping
+from typing import Optional, Union, Generator
 
-from dify_plugin.entities.model.llm import LLMResult, LLMMode
+from dify_plugin.entities.model.llm import LLMResult
 from dify_plugin.entities.model.message import PromptMessage, PromptMessageTool
 from dify_plugin.interfaces.model.openai_compatible.llm import (
     OAICompatLargeLanguageModel,
@@ -27,9 +27,6 @@ class NetmindLargeLanguageModel(OAICompatLargeLanguageModel):
             stream: bool = True,
             user: Optional[str] = None,
     ) -> Union[LLMResult, Generator]:
-        print(model_parameters)
-        print(prompt_messages)
-        print(credentials)
         cred_with_endpoint = self._update_endpoint_url(credentials=credentials)
         return super()._invoke(model, cred_with_endpoint, prompt_messages, model_parameters, tools, stop, stream, user)
 

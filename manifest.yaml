@@ -1,4 +1,4 @@
-version: 0.0.1
+version: 0.0.2
 type: plugin
 author: "netmind"
 name: "netmind"
@@ -22,7 +22,7 @@ plugins:
   models:
     - "provider/netmind.yaml"
 meta:
-  version: 0.0.1
+  version: 0.0.2
   arch:
     - "amd64"
     - "arm64"
